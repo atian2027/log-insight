@@ -30,3 +30,5 @@ application-local.properties
 *.log
 node_modules/
 application-local.properties
+data/
+.idea/
